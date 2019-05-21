@@ -2,7 +2,7 @@ Welcome to the refining_catalog_data wiki!
 
 # Table of Contents
 
-## [[A. Installing OpenRefine|Installing OpenRefine]]
-## [[B. Increasing Memory Allocations|Increasing Memory Allocations]]
-## [[B. Manipulating Columns, Rows, and Cells|Manipulating Columns, Rows, and Cells]]
-## [[D. Examples|Examples]]
+## [[A. Installing OpenRefine|A. Installing OpenRefine]]
+## [[B. Increasing Memory Allocations|B. Increasing Memory Allocations]]
+## [[C. Manipulating Columns, Rows, and Cells|C. Manipulating Columns, Rows, and Cells]]
+## [[D. Examples|D. Examples]]
