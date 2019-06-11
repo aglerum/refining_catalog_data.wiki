@@ -1,4 +1,4 @@
-Welcome to the refining_catalog_data wiki!
+Welcome to the Refining Catalog Data wiki!
 
 # Table of Contents
 
