@@ -8,12 +8,7 @@ _Scenario:_ Analyzing and cleaning data for over million items records to identi
 2.	XSLT was used to parse out only needed data elements outputting as delimited text. (xml2csv_item_reports.xsl)
 3.	The CSV was loaded into OpenRefine for editing.
 
-**Increasing memory allocations**
-1.	oXygen. Setting a Java Virtual Machine Parameter when Launching Oxygen XML Editor
-<https://www.oxygenxml.com/doc/versions/19.1/ug-editor/topics/set-parameter-in-startup-script.html>
-2.	OpenRefine. FAQ: Allocate More Memory <https://github.com/OpenRefine/OpenRefine/wiki/FAQ:-Allocate-More-Memory>
-
-What follows are procedural notes for identifying in-scoe items.
+What follows are procedural notes for identifying in-scope items.
 
 **Editing Item Data **
 1.	Open the TXT file in OpenRefine.
