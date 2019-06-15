@@ -1,4 +1,4 @@
-# Manipulating Data in OpenRefine
+# Manipulating Columns, Rows, and Cells in OpenRefine
 
 ## Faceting
 * Facet by Text
