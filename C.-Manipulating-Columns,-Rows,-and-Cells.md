@@ -2,7 +2,7 @@
 
 ## Importing data
 
-* Delimited files: CSV, TSV, DSV
+### Delimited files: CSV, TSV, DSV
 
 Since OpenRefine data is formatted as a tabular flat file, importing other tabular flat file, such as delimited files, is preferable especially when the files are large.
 
@@ -12,7 +12,7 @@ Since OpenRefine data is formatted as a tabular flat file, importing other tabul
 4. Examine the preview to verify that the data has parsed correctly.
 Click **Create Project**.
 
-* Excel
+### Excel
 
 Excel data is also tabular, but the file includes style parameters in addition to the data values. This isn't an issue unless the file is too large for OpenRefine to import.
 
@@ -24,7 +24,7 @@ The steps are exactly the same as above.
 4. Examine the preview to verify that the data has parsed correctly.
 Click **Create Project**.
 
-* MARC
+### MARC
 
 It is possible to import MARC into OpenRefine using XX in MarcEdit. This could be useful if the edits needed to be done programmatically outside of the capabilities of MarcEdit.
 
@@ -32,7 +32,8 @@ It is possible to import MARC into OpenRefine using XX in MarcEdit. This could b
 2. For the **Source File**, navigate to a `.mrc` or `.mrk` file.
 3. For the **Save File**, choose the folder and name the save file as `.tsv` or `.json`. 
 4. Click **Process**.
-* XML, including MARCXML
+
+### XML, including MARCXML
 
 _Reformatting XML_
 1. Facet by blank.
