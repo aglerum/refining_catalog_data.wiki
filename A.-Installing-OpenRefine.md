@@ -1,4 +1,4 @@
-OpenRefine is free software installed on your computer that runs in a browser.
+OpenRefine is free software installed on your computer that runs in a browser window.
 
 # Installation
 
