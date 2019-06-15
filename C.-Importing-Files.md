@@ -10,7 +10,7 @@ Since OpenRefine manipulates data in a flat, tabular structure, importing other 
 4. In the _Configuring Parsing Options_ window, examine the preview to verify that the data has parsed correctly.
 5. Click **Create Project**.
 
-### MARC
+#### MARC as TSV
 
 It is possible to import MARC into OpenRefine using a custom export function in MarcEdit. This could be useful if the edits needed to be done programmatically outside of the capabilities of MarcEdit.
 
