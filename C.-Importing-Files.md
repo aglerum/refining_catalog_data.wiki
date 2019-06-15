@@ -54,7 +54,7 @@ Hover over and click to select the element that you wish to represent rows. For 
 
 _Reformatting XML from Records to Rows_
 
-`fsu_items_east_coll_ana00.xml` was used as the example for this section.
+`fsueres20181211_excerpt.xml` was used as the example for this section.
 
 1. Remove the column for the parent element as there are no values in the column. For example, in a MARCXML file, this would be  the **marc:record** column.
 
