@@ -4,7 +4,7 @@ _Scenario:_ Analyzing and cleaning data for over million items records to identi
 
 **Overall Workflow**
 
-1.	An item report was run in ExLibris Aleph client Services outputting as XML.
+1.	A `ret-01` item report was run in ExLibris Aleph client Services and the XML result was downloaded form the Aleph remote server.
 2.	XSLT was used to parse out only needed data elements outputting as delimited text. (xml2csv_item_reports.xsl)
 3.	The CSV was loaded into OpenRefine for editing.
 
