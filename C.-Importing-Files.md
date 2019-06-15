@@ -2,38 +2,54 @@
 
 ### Delimited files: CSV, TSV, DSV
 
-Since OpenRefine data is formatted as a tabular flat file, importing other tabular flat file, such as delimited files, is preferable especially when the files are large.
+Since OpenRefine manipulates data in a flat, tabular structure, importing other tabular files, such as delimited files, is preferable especially when the files are large.
 
 1. In OpenRefine's left hand Main Menu, click on **Create Project**.
 2. Under _Get data from_ **This Computer**, click _Choose Files_.
 3. Click **Next**.
-4. Examine the preview to verify that the data has parsed correctly.
-Click **Create Project**.
+4. In the Configuring Parsing Options window, examine the preview to verify that the data has parsed correctly.
+5. Click **Create Project**.
+
+### MARC
+
+It is possible to import MARC into OpenRefine using a custom export function in MarcEdit. This could be useful if the edits needed to be done programmatically outside of the capabilities of MarcEdit.
+
+1. In MarcEdit's main menu, go to **Tools>OpenRefine>Export Data To**.
+2. For the **Source File**, navigate to a `.mrc` or `.mrk` file.
+3. For the **Save File**, choose the folder and name the save file as `.tsv` or `.json`. 
+4. Verify the Export to OpenRefine radio button is selected. 
+5. Click **Process**.
+
+Depending on the size of your file, this could take a while. Be patient!
+
+In OpenRefine, follow the same steps as above to import the `.tsv` or `.json` file.
+
+Note that importing the example file fsueres20181211.tsv, which contained XX records, resulted in importing 9,404,625 rows of data.
+
+After editing the data, export the data then import back into MarcEdit.
+
+1. In In OpenRefine's upper right hand menu, go to Export>Tab-separated value.
+2. Save the file.
+
+1. In MarcEdit's main menu, go to **Tools>OpenRefine>Import Data To**.
+2. For the **Source File**, navigate to a `.tsv` or `.json` file exported from OpenRefine.
+3. For the **Save File**, choose the folder and name the save file as `.mrk`.
+4. Verify the Import from OpenRefine radio button is selected. 
+5. Click **Process**.
 
 ### Excel
 
 Excel data is also tabular, but the file includes style parameters in addition to the data values. This isn't an issue unless the file is too large for OpenRefine to import.
 
-The steps are exactly the same as above.
-
-1. In OpenRefine's left hand Main Menu, click on **Create Project**.
-2. Under _Get data from_ **This Computer**, click _Choose Files_.
-3. Click **Next**.
-4. Examine the preview to verify that the data has parsed correctly.
-Click **Create Project**.
-
-### MARC
-
-It is possible to import MARC into OpenRefine using XX in MarcEdit. This could be useful if the edits needed to be done programmatically outside of the capabilities of MarcEdit.
-
-1. In the MarcEdit main menu, go to **Tools>OpenRefine>Export Data To**.
-2. For the **Source File**, navigate to a `.mrc` or `.mrk` file.
-3. For the **Save File**, choose the folder and name the save file as `.tsv` or `.json`. 
-4. Click **Process**.
+The steps are the same as above, except for in step 4, the Configure Parsing Options are different. If your Excel file has more than one worksheet, you can choose which worksheets to import.
 
 ### XML, including MARCXML
 
-_Reformatting XML_
+XML files can be a flat data structure, without any child elements other than those branching from the root elements. See the `fsu_items_east_coll_ana00.xml` example file. In these cases, the file is imported following the steps above and you can move directly to any editing. 
+
+However, if the XML is hierarchical, that is, if the XML consists of parent elements and child elements (or in MARC-speak, fields and sub-fields), then the data can to be reformatted from record into rows to assure that the association of any row with its original record is not lost.
+
+_Reformatting XML from Records to Rows_
 1. Facet by blank.
 1. Remove matching rows.
 1. Remove/Reorder Columns.
