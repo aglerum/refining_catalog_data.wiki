@@ -4,7 +4,7 @@ These files are located in `refining_catalog_data/examples/`.
 
 Filename |  Notes |
 --- | --- |
-fsu_items_east_coll_ana00.xml|XML result of a ret-01 Aleph Services report |
+fsu_items_east_coll_ana00.xml|XML result of a **ret-01** Aleph Services report |
 fsueres20181211_gpo.dsv|Delimiter Separated Value (delimiter =  ‡) result of an XSLT transformation|
 fsueres20181211_gpo.xlsx|Excel created from OpenRefine export|
 fsueres20181211.mrc|Original MARC of Sublibrary = FSUER/Collection = ERES|
