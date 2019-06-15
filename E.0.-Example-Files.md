@@ -5,10 +5,10 @@ These files are located in `refining_catalog_data/examples/`.
 Filename |  Notes |
 --- | --- |
 fsu_items_east_coll_ana00.xml|XML result of a **ret-01** Aleph Services report |
-fsueres20181211_gpo.dsv|Delimiter Separated Value (delimiter =  ‡) result of an XSLT transformation|
+fsueres20181211_gpo.dsv|Delimiter Separated Value (delimiter =  ‡) file result of an XSLT transformation|
 fsueres20181211_gpo.xlsx|Excel created from OpenRefine export|
 fsueres20181211.mrc|Original MARC of Sublibrary = FSUER/Collection = ERES|
 fsueres20181211.mrk|fsueres20181211.mrc MARC transformed to MRK using MarcEdit|
 fsueres20181211.tsv|fsueres20181211.mrk exported as a Tab-Delimited file using MarcEdit|
 fsueres20181211.xml|fsueres20181211.mrc transformed to MARCXML using MarcEdit|
-xml2dsv_item_reports.xsl |XSLT used to transform MARCXML to a Delimiter Separated Value  (delimiter =  ‡)|
+xml2dsv_item_reports.xsl |XSLT used to transform MARCXML to a Delimiter Separated Value (delimiter =  ‡) file|
