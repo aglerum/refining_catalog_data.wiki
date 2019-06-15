@@ -1,4 +1,4 @@
-## Importing files
+## Importing files into OpenRefine
 
 ### Delimited files: CSV, TSV, DSV
 
