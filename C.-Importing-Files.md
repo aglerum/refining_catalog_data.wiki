@@ -54,7 +54,15 @@ Hover over and click to select the element that you wish to represent rows. For 
 
 _Reformatting XML from Records to Rows_
 
+`fsu_items_east_coll_ana00.xml` was used as the example for this section.
+
 1. Remove the column for the parent element as there are no values in the column. For example, in a MARCXML file, this would be  the **marc:record** column.
-1. Facet by blank.
-1. Remove matching rows.
+
+Attempt to identify the column with the most child elements. This may be a trial and error process, especially with a large file, that can be done using the **Facet by Blank** facet. The goal is to facet columns by  until there are only blank rows. 
+
+1. In the Title column's pull down menu, go to Facet>Facet by blank (the last option).
+2. Repeat the same with a few other columns that are expected to have multiple child elements. This often is found in the XX fields.
+3. Compare the column facets to determine which one has the 
+Remove matching rows.
+4. Romove matching rows
 1. Remove/Reorder Columns.
