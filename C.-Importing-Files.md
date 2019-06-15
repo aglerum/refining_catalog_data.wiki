@@ -7,7 +7,7 @@ Since OpenRefine manipulates data in a flat, tabular structure, importing other 
 1. In OpenRefine's left hand Main Menu, click on **Create Project**.
 2. Under _Get data from_ **This Computer**, click _Choose Files_.
 3. Click **Next**.
-4. In the Configuring Parsing Options window, examine the preview to verify that the data has parsed correctly.
+4. In the _Configuring Parsing Options_ window, examine the preview to verify that the data has parsed correctly.
 5. Click **Create Project**.
 
 ### MARC
@@ -30,12 +30,11 @@ After editing the data, export the data then import back into MarcEdit.
 
 1. In In OpenRefine's upper right hand menu, go to Export>Tab-separated value.
 2. Save the file.
-
-1. In MarcEdit's main menu, go to **Tools>OpenRefine>Import Data To**.
-2. For the **Source File**, navigate to a `.tsv` or `.json` file exported from OpenRefine.
-3. For the **Save File**, choose the folder and name the save file as `.mrk`.
-4. Verify the Import from OpenRefine radio button is selected. 
-5. Click **Process**.
+3. In MarcEdit's main menu, go to **Tools>OpenRefine>Import Data To**.
+4. For the **Source File**, navigate to a `.tsv` or `.json` file exported from OpenRefine.
+5. For the **Save File**, choose the folder and name the save file as `.mrk`.
+6. Verify the Import from OpenRefine radio button is selected. 
+7. Click **Process**.
 
 ### Excel
 
@@ -49,7 +48,13 @@ XML files can be a flat data structure, without any child elements other than th
 
 However, if the XML is hierarchical, that is, if the XML consists of parent elements and child elements (or in MARC-speak, fields and sub-fields), then the data can to be reformatted from record into rows to assure that the association of any row with its original record is not lost.
 
+Import the XML file following the steps above. Note the difference in step 4. The _Configuring Parsing Options_ window has an instruction to _Click on the first XML element corresponding to the first record to load_.
+
+Hover over and click to select the element that you wish to represent rows. For example, in a MARCXML file, this would be `<marc:record>`, not root element `<marc:collection>`.
+
 _Reformatting XML from Records to Rows_
+
+1. Remove the column for the parent element as there are no values in the column. For example, in a MARCXML file, this would be  the **marc:record** column.
 1. Facet by blank.
 1. Remove matching rows.
 1. Remove/Reorder Columns.
