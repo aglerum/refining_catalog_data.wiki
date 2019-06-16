@@ -77,4 +77,4 @@ Identify a column that has values present in each record. For example, if the re
 
 However, if the XML is hierarchical, that is, if the XML consists of child elements nested inside of parent elements and  (or in MARC-speak, sub-fields of a field), then the data needs to be reformatted from records into rows to assure that the association of any row with its original record is not lost.
 
-For instructions handling this situation, see [[C.1 Reformatting Nested Data|C.1 Reformatting Nested Data]].
+For instructions handling this situation, see [[B.1 Reformatting Nested Data|B.1 Reformatting Nested Data]].
