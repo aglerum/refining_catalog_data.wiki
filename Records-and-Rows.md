@@ -16,3 +16,18 @@ Rows on the other hand, do not have any stipulations on the order of columns or 
 
 [[records.jpg]]
 
+## Creating Record and Row Indexes
+
+### Record Index
+
+These instructions are based on a project created by importing marc_data_reformatted.tsv.
+
+1. If not so already, change the _Show as:_ mode to **record**. 
+2. In the **bib_num** column, go to **Edit column>Add a column based on this column...** and name the new column **record_index**.
+3. Enter this GREL: `row.record.index`
+
+### Row index
+
+1. If not so already, change the _Show as:_ mode to **rows**. 
+2. In the **bib_num** column, go to **Edit column>Add a column based on this column...** and name the new column **row_index**.
+3. Enter this GREL: `rowIndex+1`.
