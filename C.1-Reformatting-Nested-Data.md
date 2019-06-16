@@ -1,6 +1,6 @@
 ## Reformatting Nested XML Data
 
-Follow the instructions in [[C. Importing Files|Importing Files]] to create a Project by importing `marc_data.xml`.
+Follow the instructions in [[C. Importing Files|C. Importing Files]] to create a Project by importing `marc_data.xml`.
 
 Note the red lines above the headers that represent nested fields. Also note that in the top info bar, _Show as:_ has **records** in bold and rows as a hyperlink. This indicates that the project is in Record Mode.
 
@@ -10,7 +10,7 @@ Remove the parent element column, i.e. **record**.
 
 #### Rename Columns
 
-Rename each column to remove the path of the enclosing elements. This is optional but recommended because spaces in column names affect the format of GREL expressions. For example, change **record - urls** to **urls** and **record - urls - url** to **url**. 
+Rename each column to remove the path of the enclosing elements. This is optional but recommended because spaces in column names affect GREL expressions. For example, change **record - urls** to **urls** and **record - urls - url** to **url**. 
 
 1. For each column, go to **Edit column>Rename this column**.
 
@@ -20,20 +20,22 @@ Change the number of rows to show from 10 to 50.
 
 1. In the top info bar, _Show:_ 5 **10** 25 50 rows (the default), click on **50**.
 
-Scroll through the data to review. Note that all records have a values for **bib_num** but not all records (i.e. the record for bib number 020015978) have values for **link**. This is why we cannot assume that if a value is blank that the entire record is blank.
+Scroll through the data to review. Note that all records have a values for **bib_num** but not all records (i.e. the record for bib number 020015978) have values for **link**. This is why we cannot assume that if a value in any column is blank then the entire record is blank.
 
-#### Verify Cells that Appear Blank Truly Are
+#### Verify Cells are Truly Blank
 
-Sometimes the data set includes values that appear to the blank but actually contains spaces. This causes problems when faceting the columns by blank. If you data set is small with only a few columns and rows, it is easy enough to identify them.
+Sometimes the data set includes values that appear to the blank but actually contains spaces. This causes problems when faceting the columns by blank. Identify columns that contain only values that are space or are truly blank..
 
 1. In the **urls** column, go to **Facet>Text facet**.
-2. Notice there are two choices for the text facet plus a blank facet, but the two text facets do not contain any information. This often is the case with columns for parent elements. If the text facets are all spaces or blanks, the column can be deleted. 
-3. In the column's pull down menu, go to **Edit column>Remove this column**.
-4. Repeat these steps for the **url** column.
+
+Notice there are two choices for the text facet plus a blank facet, but the two text facets do not contain any information. This often is the case with columns for parent elements. If the text facets are all spaces or blanks, the column can be deleted. 
+
+1. In the column's pull down menu, go to **Edit column>Remove this column**.
+2. Repeat these steps for the **url** column.
 
 #### Create a Row ID index
 
-_Note: _When working with Aleph data, this often is the Bib number. A word of caution though, if the data comes from the MARC record, as opposed to an Aleph Sequential report, the "Bib number" is likely taken from the `MARC 001` field which is not always present in Aleph records. For this tutorial, `marc_data.xml` does have Bib numbers for each record.
+_Note: _When working with Aleph data, this often is the Bib number. A word of caution though, if the data comes from the MARC record, as opposed to an Aleph Sequential report, the "Bib number" is likely taken from the `MARC 001` field which is not always present in Aleph records. For this tutorial, `marc_data.xml` has Bib numbers for each record.
 
 1. Identify a column that contains a unique identifier for the record (i.e. **bib_num**). 
 2. Move that column to first position by going to **Edit column>Move column to beginning**.
@@ -50,17 +52,13 @@ if(not(isNull(cells.blvl.value)),cells.blvl.value,'NULL') +
 if(not(isNull(cells.form.value)),cells.form.value,'NULL') +
 if(not(isNull(cells.gpub.value)),cells.gpub.value,'NULL')`.
 9. Click OK.
-10. In the **concat** column, go to **Facet>Text facet**.
 
+#### Find the Rows with All NULL values
 
-
-
-#### Facet by Blank to Find Rows with Values
-
-1. For each column, go to **Facet>Customized facets>Facet by blank (null or empty string)**.
-2. Any column that has all blank fields, i.e. the true facet, can be removed.
-2. Review the facet panes. Examine any facets  
+1. In the **concat** column, go to **Facet>Text facet**.
+2. In the facet pane, click on **count** next to _Sort by:_ so that the text with the greatest number of occurrences displays first.
+3. Click the facet with the highest count, which should only have NULL values: `NULLNULLNULLNULLNULLNULLNULLNULLNULL`.
 
 #### Delete Empty Rows
 
-3. In the **All** column, go to **Edit rows>Remove all matching rows**.
+1. In the **All** column, go to **Edit rows>Remove all matching rows**.
