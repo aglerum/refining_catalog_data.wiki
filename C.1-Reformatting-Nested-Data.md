@@ -62,3 +62,11 @@ if(not(isNull(cells.gpub.value)),cells.gpub.value,'NULL')`.
 #### Delete Empty Rows
 
 1. In the **All** column, go to **Edit rows>Remove all matching rows**.
+
+#### Export the Reformatted Data
+
+_Note: _When working with numerical data or standardized text strings, an export as CSV is fine, but when working with bibliographical data, especially title information, any quotes or commas as part of the text string can cause issues when exporting as Comma Separated Values. Tabular data can also be exported as an Excel file.
+
+1. Delete the **concat** column since it is no longer needed.
+2. Export the project by going to the top right hand **Export** button and choosing **Tab-separated value**.
+3. Rename the file as `marc_data_reformatted.tsv`
