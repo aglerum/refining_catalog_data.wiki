@@ -3,8 +3,9 @@ Welcome to the Refining Catalog Data wiki. This documentation supports a worksho
 ## Table of Contents
 
 ### [[A. Installing OpenRefine|A. Installing OpenRefine]]
-### [[B. Increasing Memory|B. Increasing Memory]]
-### [[C. Importing Files|C. Importing Files]]
+### [[A.1. Increasing Memory|B. Increasing Memory]]
+### [[B. Importing Files|C. Importing Files]]
+### [[C. Record and Rows|C. Record and Rows]]
 ### [[D. Columns, Rows, and Cells|D. Columns, Rows, and Cells]]
 ### [[E. Examples|E. Examples]]
 ### [[F. OpenRefine Resources|F. OpenRefine Resources]]
