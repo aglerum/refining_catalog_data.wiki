@@ -10,7 +10,7 @@
 * [Cleaning Data with OpenRefine](https://libjohn.github.io/openrefine/grel)
 * [OpenRefine](https://www.bits.vib.be/index.php/software-overview/openrefine)
 * [Course: OpenRefine Foundation](https://courses.tranzf.org/course/view.php?id=18)
-* [Library Carpentry OpenRefine(https://librarycarpentry.org/lc-open-refine/)]
+* [Library Carpentry OpenRefine](https://librarycarpentry.org/lc-open-refine/)]
 * [Wikidata:Tools/OpenRefine - Wikidata](https://www.wikidata.org/wiki/Wikidata:Tools/OpenRefine)
 
 ### Libraries
@@ -33,6 +33,8 @@
 ### GREL
 * [General Refine Expression Language (GREL) Reference](https://github.com/OpenRefine/OpenRefine/wiki/Documentation-For-Users#reference)
 * GREL snippets in the [FSU Libraries Discovery Data Services Wiki](https://github.com/aglerum/discovery_data/wiki)
+* [RefinePro Knowledge Base for OpenRefine](http://kb.refinepro.com)
+     * [Introduction to GREL (video)](http://kb.refinepro.com/2015/03/video-introduction-to-grel.html)
 
 ### Regular Expressions
 
@@ -40,5 +42,4 @@
 * [Online regex tester and debugger: PHP, PCRE, Python, Golang and JavaScript](https://regex101.com/)
 * [RegEx Cheatsheet](http://www.cheatography.com/davechild/cheat-sheets/regular-expressions/)
 * [Regular expressions (regex)](http://dh.obdurodon.org/regex.html)
-
 
