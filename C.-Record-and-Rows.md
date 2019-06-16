@@ -8,7 +8,7 @@ The record's unique identifier (e.g. bib number) must only be present in the fir
 
 If the record's unique identifier is present in more than the first row of the record, then blank down that column by going to Edit cells>Transform...>Blank down.
 
-[[records.jpg]]
+![image of OpenRefine data in record mode](https://github.com/aglerum/refining_catalog_data/blob/master/Screenshots/records.jpg)
 
 ### Rows
 
