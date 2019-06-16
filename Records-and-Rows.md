@@ -1,0 +1,18 @@
+## Differences between Records vs. Rows
+
+### Records
+
+OpenRefine data can be displayed as records or as rows. Sometime the difference is subtle, but it can be significant depending on how the data is to be manipulated.
+
+The record's unique identifier (e.g. bib number) must only be present in the first column of the record. Otherwise, if identifier is present in every row, the data set is interpreted as rows and not as a record. To be interpreted as a record, the identifier column must be at the first column position and the subsequent cells in that column must be blank for each record.
+
+If the record's unique identifier is present in more than the first row of the record, then blank down that column by going to Edit cells>Transform...>Blank down.
+
+[[records.jpg]]
+
+### Rows
+
+Rows on the other hand, do not have any stipulations on the order of columns or whether information is repeated in subsequent cells.
+
+[[records.jpg]]
+
