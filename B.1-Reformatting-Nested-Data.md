@@ -1,6 +1,6 @@
 ## Reformatting Nested XML Data
 
-Follow the instructions in [[C. Importing Files|C. Importing Files]] to create a Project by importing `marc_data.xml`.
+Follow the instructions in [[B. Importing Files|B. Importing Files]] to create a Project by importing `marc_data.xml`.
 
 Note the red lines above the headers that represent nested fields. Also note that in the top info bar, _Show as:_ has **records** in bold and rows as a hyperlink. This indicates that the project is in Record Mode.
 
