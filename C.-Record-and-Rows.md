@@ -22,14 +22,14 @@ Rows on the other hand, do not have any stipulations on the order of columns or 
 
 For an example, create a project by importing `marc_data_reformatted.tsv`. In that data set, **bib_num** would be the identifier column.
 
-If not so already, verify that the identifier values not repeated in subsequent rows then change the _Show as:_ mode to **record**. 
+If not so already, verify that the identifier values not repeated in subsequent rows and that the _Show as:_ mode is 
 
 1. In the identifier column, go to **Edit column>Add a column based on this column...** and name the new column something like **record_index**.
 2. Enter this GREL: `row.record.index`
 
 ### Row index
 
-If not so already, change the _Show as:_ mode to **rows**. 
+Verify that the _Show as:_ mode is **rows**. 
 
 1. In the identifier column, go to **Edit column>Add a column based on this column...** and name the new column something like **row_index**.
 2. Enter this GREL: `rowIndex+1`.
