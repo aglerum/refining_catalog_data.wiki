@@ -50,21 +50,42 @@ The steps are the same as above, except for in step 4, the Configure Parsing Opt
 
 ### XML
 
-XML files can be a flat data structure, without any child elements other than those branching from the root elements. See the `fsu_items_excerpt.xml` example file. Import the file following the steps 1-3. For step 4, the _Configuring Parsing Options_ window has an instruction to _Click on the first XML element corresponding to the first record to load_. Hover over and click to select the element that you wish to represent rows. In `fsu_items_excerpt.xml` this would be the `<section-02>`. In a MARCXML file, this would be `<marc:record>`, not root element `<marc:collection>`. After the Project is created, delete any empty rows.
+XML files can be a flat data structure, without any child elements other than those branching from the root elements. See the `fsu_items_excerpt.xml` example file. 
 
-1. Remove the column for the parent element as there are no values in the column. In this example, the **<section-02>** column.
+Import the file following the steps 1-3. For step 4, the _Configuring Parsing Options_ window has an instruction to _Click on the first XML element corresponding to the first record to load_. Hover over and click to select the element that you wish to represent rows. In `fsu_items_excerpt.xml` this would be the `<section-02>`. In a MARCXML file, this would be `<marc:record>`, not root element `<marc:collection>`. 
+
+After the Project is created, remove the column for the parent element as there are no values in the column for the parent element. For example, the **<section-02>** column. Then, delete any empty rows.
 
 #### Remove columns
 
+_Method 1_
 
+1. In the column's pull down menu, go to **Edit column>Remove this column**.
 
-2. Identify a column that has values present in each record. For example, if the record has a document or index number. In this example, it would be 
-In the Title column's pull down menu, go to Facet>Facet by blank (the last option).
-3. Repeat the same with a few other columns that are expected to have multiple child elements. This often is found in the XX fields.
-4. Compare the column facets to determine which one has the 
-5. Romove matching rows
-6. Remove/Reorder Columns.
+_Method 2_
 
-However, if the XML is hierarchical, that is, if the XML consists of parent elements and child elements (or in MARC-speak, fields and sub-fields), then the data can to be reformatted from record into rows to assure that the association of any row with its original record is not lost.
+1. In the **All** column's pull down menu, go to **Edit columns>Re-order/remove this columns**.
+2. Drag the column to be deleted to the right hand _Drop columns here to remove _ pane.
 
-2. Attempt to identify the column with the most child elements. This may be a trial and error process, especially with a large file, that can be done using the **Facet by Blank** facet. The goal is to facet columns by  until there are only blank rows. 
+#### Delete Empty Rows (flat data)
+
+Identify a column that has values present in each record. For example, if the record has a document or index number. In this example, it would be **section-02 - z13-doc-number**.
+ 
+1. In the column's pull down menu, go to **Facet>Customized facets>Facet by blank (null or empty string)**.
+2. In the facet pane, select **true**. 
+3. In the **All** column's pull down menu, go to **Edit rows>Remove all matching rows**.
+
+However, if the XML is hierarchical, that is, if the XML consists of child elements nested inside of parent elements and  (or in MARC-speak, sub-fields of a field), then the data needs to be reformatted from records into rows to assure that the association of any row with its original record is not lost.
+
+#### Delete Empty Rows (nested data)
+
+Follow the instructions above to create a Project importing `fsueres20181211_excerpt_data.xml`.
+
+Note the red lines above the headers that represent nested fields. Also note that Show as: has **records** in bold and rows as a hyperlink. This indicated that the project is in Record Mode.
+
+[Nested.jpg]
+
+1. For the most interior nested columns with data, e.g. `marc:record - marc:datafield - marc:subfield`, use the pull down menu to go to **Facet>Customized facets>Facet by blank (null or empty string)**.
+2. For the second most interior nested columns with data, e.g. `marc:record - marc:datafield - tag`, use the pull down menu to go to **Facet>Customized facets>Facet by blank (null or empty string)**.
+2. In the facet pane, select **true**. 
+3. In the **All** column's pull down menu, go to **Edit rows>Remove all matching rows**.
