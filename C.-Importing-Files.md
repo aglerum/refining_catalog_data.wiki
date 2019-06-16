@@ -64,28 +64,67 @@ _Method 1_
 
 _Method 2_
 
-1. In the **All** column's pull down menu, go to **Edit columns>Re-order/remove this columns**.
+1. In the **All** column, go to **Edit columns>Re-order/remove this columns**.
 2. Drag the column to be deleted to the right hand _Drop columns here to remove _ pane.
 
 #### Delete Empty Rows (flat data)
 
 Identify a column that has values present in each record. For example, if the record has a document or index number. In this example, it would be **section-02 - z13-doc-number**.
  
-1. In the column's pull down menu, go to **Facet>Customized facets>Facet by blank (null or empty string)**.
+1. In the column, go to **Facet>Customized facets>Facet by blank (null or empty string)**.
 2. In the facet pane, select **true**. 
-3. In the **All** column's pull down menu, go to **Edit rows>Remove all matching rows**.
+3. In the **All** column, go to **Edit rows>Remove all matching rows**.
 
 However, if the XML is hierarchical, that is, if the XML consists of child elements nested inside of parent elements and  (or in MARC-speak, sub-fields of a field), then the data needs to be reformatted from records into rows to assure that the association of any row with its original record is not lost.
 
-#### Delete Empty Rows (nested data)
+Follow the instructions above to create a Project importing `marc_data.xml`. Remove the parent element's column (i.e. **record**.
 
-Follow the instructions above to create a Project importing `fsueres20181211_excerpt_data.xml`.
-
-Note the red lines above the headers that represent nested fields. Also note that Show as: has **records** in bold and rows as a hyperlink. This indicated that the project is in Record Mode.
+Note the red lines above the headers that represent nested fields. Also note that in the top info bar, _Show as:_ has **records** in bold and rows as a hyperlink. This indicates that the project is in Record Mode.
 
 [Nested.jpg]
 
-1. For the most interior nested columns with data, e.g. `marc:record - marc:datafield - marc:subfield`, use the pull down menu to go to **Facet>Customized facets>Facet by blank (null or empty string)**.
-2. For the second most interior nested columns with data, e.g. `marc:record - marc:datafield - tag`, use the pull down menu to go to **Facet>Customized facets>Facet by blank (null or empty string)**.
-2. In the facet pane, select **true**. 
-3. In the **All** column's pull down menu, go to **Edit rows>Remove all matching rows**.
+#### Rename Columns
+
+Rename each column to remove the path of the enclosing elements. This is optional but recommended because spaces in column names affect the format of GREL expressions. For example, change **record - urls** to **urls** and **record - urls - url** to **url**. 
+
+1. For each column, go to **Edit column>Rename this column**.
+
+#### Review the data set
+
+Change the number of rows to show from 10 to 50.
+
+1. In the top info bar, _Show:_ 5 **10** 25 50 rows (the default), click on **50**.
+
+Scroll through the data to review. Note that all records have a values for **bib_num** but not all records (i.e. the record for bib number 020015978) have values for **link**. This is why we cannot assume that if a value is blank that the entire record is blank.
+
+#### Verify Cells that Appear Blank Truly Are
+
+Sometimes the data set includes values that appear to the blank but actually contains spaces. This causes problems when faceting the columns by blank. If you data set is small with only a few columns and rows, it is easy enough to identify them.
+
+For example, 
+
+#### Create a Row ID index
+
+_Note: _When working with Aleph data, this often is the Bib number. A word of caution though, if the data comes from the MARC record, as opposed to an Aleph Sequential report, the "BIB Number" is likely taken from the `MARC 001` field which is not always present in Aleph records. For this tutorial, `marc_data.xml` does have Bib numbers for each record.
+
+1. Identify a column that contains a unique identifier for the record (i.e. **bib_num**). 
+2. Move that column to first position by going to **Edit column>Move column to beginning**.
+5. Change the mode so that _Show as:_ has **rows** in bold and records as a hyperlink.
+6. In the **bib_num** column, go to **Edit cells>Fill down**.
+7. In the same column, go to **Edit column>Add a column based on this column...** and name the new column **row_ID**.
+8. Enter this GREL: `value + cells.urls.value + cells.url.value + cells.ind1.value + cells.ind2.value + cells.link.value + cells.orgCode.value + cells.gpo.value + cells.type.value + cells.blvl.value + cells.form.value + cells.gpub.value` to concatenate the values of the **bib_num** and **record_index** columns with an intervening delimiter.
+9. Click OK.
+10. In the **bib_index** column, go to **Facet>Text facet**.
+
+
+
+
+#### Facet by Blank to Find Rows with Values
+
+1. For each column, go to **Facet>Customized facets>Facet by blank (null or empty string)**.
+2. Any column that has all blank fields, i.e. the true facet, can be removed.
+2. Review the facet panes. Examine any facets  
+
+#### Delete Empty Rows
+
+3. In the **All** column, go to **Edit rows>Remove all matching rows**.
