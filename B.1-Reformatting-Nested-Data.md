@@ -4,7 +4,9 @@ Follow the instructions in [[B. Importing Files|B. Importing Files]] to create a
 
 Note the red lines above the headers that represent nested fields. Also note that in the top info bar, _Show as:_ has **records** in bold and rows as a hyperlink. This indicates that the project is in Record Mode.
 
-[Nested.jpg]
+See the [nested.jpg](Screenshots/nested.jpg) screenshot.
+
+![image of nested OpenRefine data](Screenshots/nested.jpg)
 
 Remove the parent element column, i.e. **record**.
 
