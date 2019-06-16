@@ -14,7 +14,7 @@ If the record's unique identifier is present in more than the first row of the r
 
 Rows on the other hand, do not have any stipulations on the order of columns or whether information is repeated in subsequent cells.
 
-[[records.jpg]]
+![image of OpenRefine data in row mode](https://github.com/aglerum/refining_catalog_data/blob/master/Screenshots/rows.jpg)
 
 ## Creating Record and Row Indexes
 
