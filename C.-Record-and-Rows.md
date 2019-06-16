@@ -1,4 +1,4 @@
-## Differences between Records vs. Rows
+## Records vs. Rows
 
 ### Records
 
