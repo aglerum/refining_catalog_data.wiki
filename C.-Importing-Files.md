@@ -50,9 +50,9 @@ The steps are the same as above, except for in step 4, the Configure Parsing Opt
 
 ### XML
 
-XML files can be a flat data structure, without any child elements other than those branching from the root elements. See the `fsu_items_excerpt.xml` example file. 
+XML files can be a flat data structure, without any child elements other than those branching from the root elements, like the `fsu_items_excerpt.xml` example file. 
 
-Import the file following the steps 1-3. For step 4, the _Configuring Parsing Options_ window has an instruction to _Click on the first XML element corresponding to the first record to load_. Hover over and click to select the element that you wish to represent rows. In `fsu_items_excerpt.xml` this would be the `<section-02>`. In a MARCXML file, this would be `<marc:record>`, not root element `<marc:collection>`. 
+Import this file following the steps 1-3. For step 4, the _Configuring Parsing Options_ window has an instruction to _Click on the first XML element corresponding to the first record to load_. Hover over and click to select the element that you wish to represent rows. In `fsu_items_excerpt.xml` this would be the `<section-02>`. In a MARCXML file, this would be `<marc:record>`, not root element `<marc:collection>`. 
 
 After the Project is created, remove the column for the parent element as there are no values in the column for the parent element. For example, the **<section-02>** column. Then, delete any empty rows.
 
