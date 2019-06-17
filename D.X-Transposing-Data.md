@@ -195,7 +195,7 @@ To delete the rows great than row 1 (which now contains values for the new colum
 1. Change _Show as:_ to **rows** mode.
 2. For the identifier column (i.e. **Record**) [Facet by blank](https://github.com/aglerum/refining_catalog_data/wiki/D.X-Facets#facet-by-blank).
 3. In the facet pane, select **true**.
-4. In the **All** column, go to **Edit rows>Remove all matching rows**.
+4. [Remove all matching rows[(https://github.com/aglerum/refining_catalog_data/wiki/C.-Record-and-Rows#deleting-rows).
 
 _Final_
 
