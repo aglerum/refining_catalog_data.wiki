@@ -1,14 +1,10 @@
 # Manipulating Data in OpenRefine
 
-## [[D.X Facets|D.X Facets]]
+## [[X.X Facets|X.X Facets]]
 
-## [[D.X Adding columns|D.X Adding columns]]
+## [[X.X Adding columns|X.X Adding columns]]
 
-### Add new columns
-
-### Add new columns with data “based on”
-
-## [[D.X Adding rows|D.X Adding rows]]
+## [[X.X Adding rows|X.X Adding rows]]
 
 OpenRefine does not have a specific function for adding rows, but rows can be added following these steps.
 
