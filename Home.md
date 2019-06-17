@@ -6,6 +6,6 @@ Welcome to the Refining Catalog Data wiki. This documentation supports a worksho
 ### [[A.1 Increasing Memory|A.1 Increasing Memory]]
 ### [[B. Importing Files|B. Importing Files]]
 ### [[C. Record and Rows|C. Record and Rows]]
-### [[D. Columns, Rows, and Cells|D. Columns, Rows, and Cells]]
+### [[D. Manipulating Data|D. Manipulating Data]]
 ### [[E. Examples|E. Examples]]
-### [[F. OpenRefine Resources|F. OpenRefine Resources]]
+### [[F. Resources|F. Resources]]
