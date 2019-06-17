@@ -1,4 +1,4 @@
-## Faceting columns in OpenRefine
+## Faceting Columns in OpenRefine
 
 ### Common facets
 
