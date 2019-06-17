@@ -120,11 +120,49 @@ _Method 2 Result_
 
 ### Transposing Rows into Columns
 
-There are also two methods for this transposition. One method splits a row with delimiter separated values into two columns. The other method creates columns from values that are not delimited.
+There are also two methods for this transposing rows to columns. One method splits the row into a specified number of columns. The other method creates columns from values that are not delimited. The rows are transposed into columns for each index in the record. For example, the first row in the record is transformed into a column for row 1, the second row in the record is transformed into a column for row 2, etc. 
 
-####
+#### Method 1: Transposing Rows into a Specified Number of Columns
 
-Transpose row into columns for each index in the record. For example, the first row in the record is transformed into a column for Value1, the second row in the record is transformed into a column for Value2, etc. 
+_Original_
+
+|Record|Categories|
+|---|---|
+|1|Location:Main|
+|1|Formats:Print|
+|2|Location:Main|
+|2|Formats:Media|
+|3|Location:Medical|
+|3|Formats:Online resource|
+
+1. For the first column to be transposed, go to **Transpose cells in rows into columns ...**
+2. Enter a number for _How many rows to transpose?_
+3. Click **OK**.
+
+_Method 1 Result: Two columns_
+
+|Record|Categories1|Categories2|
+|---|---|---|
+|1|Location:Main|Formats:Print|
+|1| | |
+|2|Location:Main|Formats:Media|
+|2| | |
+|3|Location:Medical|Formats:Online resource|
+|3| | |
+
+_Method 1 Result: Three columns_
+
+|Record|Categories1|Categories2|Categories3|
+|---|---|---|---|
+|1|Location:Main|Formats:Print|Location:Main|
+|1| | | |
+|2| | | |
+|2|Formats:Media|Location:Medical|Formats:Online resource|
+|3| | | |
+|3| | | |
+
+
+#### Method 2: Transposing Rows with Non-delimited Values into Columns
 
 _Original_
 
@@ -133,11 +171,16 @@ _Original_
 |1|Online resource|
 | |Media|
 | |Print|
+|2|Print|
+| |Microform|
+| |Media|
 
 1. For the column that has the Add a column based on that new column using this GREL: `row.record.cells["NAME-OF-COLUMN-TO-TRANSPOSE"].value[0]` for Row Index 1 of the record; `row.record.cells["NAME-OF-COLUMN-TO-TRANSPOSE"].value[1]` for Row Index 2 of the record, etc.
 2. Blank down the first, i.e. index column
 3. Facet by blank
 4. Remove matching rows
+
+[transpose3.jpg]
 
 _Result_
 
