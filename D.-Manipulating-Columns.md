@@ -7,7 +7,11 @@
 
 ### Add column based on this column...
 
-This is a particularly versatile function. The new column values can be the value of the column based on (`value`), blank (``), an entered new value (`New value`), or a new value created by a GREL expression (`if(or(value == 'Print',value == 'Media'),'Physical','Electronic')`). This last example would be appropriate for a column that contains the values `Print`, `Media`, `Online resources`.
+This is a particularly versatile function. 
+
+The new column values can be the value of the column based on (`value`), blank (``), an entered new value (`New value`), or a new value created by a GREL expression (`if(or(value == 'Print',value == 'Media'),'Physical','Electronic')`). 
+
+This last example would be appropriate for a column that contains the values `Print`, `Media`, `Online resources`.
 
 1. Go to **Edit column>Add column based on this column...**
 2. Name the new column and enter appropriate GREL.
