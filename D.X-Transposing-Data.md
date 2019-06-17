@@ -6,8 +6,8 @@ This process should be performed in **Row** mode.
 
 _Original_
 
-|---|---|
 |Record|Formats|
+|---|---|
 |1|Online resource|
 | |Media|
 | |Print|
@@ -18,8 +18,8 @@ _Original_
 
 _Result_
 
-|---|---|
 |Record|Formats|
+|---|---|
 |1|Online resource;Media;Print |
 | | |
 | | |
@@ -28,8 +28,8 @@ The empty rows can be deleted.
 
 _Final_
 
-|---|---|
 |Record|Formats|
+|---|---|
 |1|Online resource;Media;Print |
 
 ## Split Multi-valued Cell
@@ -42,8 +42,8 @@ With the project `Show as:` set to `Records`, go to the dropdown menu of the col
 
 _Original_
 
-|---|---|
 |Record|Formats|
+|---|---|
 |1|Online resource;Media;Print |
 
 1. For the column with joined cells (i.e. the Formats column), go to **Edit cells>Split multi-valued cells**.
@@ -53,8 +53,8 @@ _Original_
 
 _Result_
 
-|---|---|
 |Record|Formats|
+|---|---|
 |1|Online resource|
 | |Media|
 | |Print|
@@ -69,8 +69,8 @@ This process should be performed in **Row** mode.
 
 _Original_
 
-|---|---|---|
 |Record|Location|Formats|
+|---|---|---|
 |1|Main|Print|
 |2|Main|Media|
 |3|Medical|Online resource|
@@ -86,8 +86,8 @@ _Original_
 
 _Method 1 Result_
 
-|---|---|---|
 |Record|Category|Values|
+|---|---|---|
 |1|Location|Main|
 |1|Formats|Print|
 |2|Location|Main|
@@ -109,8 +109,8 @@ _Method 1 Result_
 
 _Method 2 Result_
 
-|---|---|---|
 |Record|Categories|
+|---|---|
 |1|Location:Main|
 |1|Formats:Print|
 |2|Location:Main|
@@ -128,8 +128,8 @@ Transpose row into columns for each index in the record. For example, the first 
 
 _Original_
 
-|---|---|
 |Record|Formats|
+|---|---|
 |1|Online resource|
 | |Media|
 | |Print|
@@ -141,8 +141,8 @@ _Original_
 
 _Result_
 
-|---|---|
 |Record|Formats|Format1|Format2|Format3|
+|---|---|---|---|---|
 |1|Online resource|Online resource|Media|Print|
 | |Media| | | |
 | |Print| | | |
@@ -151,6 +151,6 @@ Record rows 2 and 3 can now be deleted.
 
 _Final_
 
-|---|---|
 |Record|Formats|Format1|Format2|Format3|
+|---|---|---|---|---|
 |1|Online resource|Online resource|Media|Print|
