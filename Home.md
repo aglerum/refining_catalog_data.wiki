@@ -4,6 +4,7 @@ Welcome to the Refining Catalog Data wiki. This documentation supports a tutoria
 
 ### [[A. Installing OpenRefine|A. Installing OpenRefine]]
 #### [[A.1 Increasing Memory|A.1 Increasing Memory]]
+#### [[A.2 Large Files|A.2 Large Files]]
 ### [[B. Importing Files|B. Importing Files]]
 #### [[B.1 Reformatting Nested Data|B.1 Reformatting Nested Data]]
 ### [[C. Record and Rows|C. Record and Rows]]
@@ -19,4 +20,3 @@ Welcome to the Refining Catalog Data wiki. This documentation supports a tutoria
 #### [[F.1 Data Analysis Example 1|F.1 Data Analysis Example 1]]
 #### [[F.2 Data Analysis Example 2|F.2 Data Analysis Example 2]]
 ### [[G. Resources|G. Resources]]
-
