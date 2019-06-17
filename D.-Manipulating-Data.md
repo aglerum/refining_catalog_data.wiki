@@ -2,14 +2,6 @@
 
 ## [[D.X Facets|D.X Facets]]
 
-### Common facets
-
-#### Facet by Text
-
-#### Facet by Blank	
-
-### Custom Facets
-
 ## [[D.X Adding columns|D.X Adding columns]]
 
 ### Add new columns
