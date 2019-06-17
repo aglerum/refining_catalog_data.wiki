@@ -3,14 +3,14 @@
 ### Official OpenRefine Sites
 
 * [OpenRefine Website](http://openrefine.org)
-* [OpenRefine GitHub Wiki](https://github.com/OpenRefine/OpenRefine/wiki)]
+* [OpenRefine GitHub Wiki](https://github.com/OpenRefine/OpenRefine/wiki)
 
 ### General
 
 * [Cleaning Data with OpenRefine](https://libjohn.github.io/openrefine/grel)
 * [OpenRefine](https://www.bits.vib.be/index.php/software-overview/openrefine)
 * [Course: OpenRefine Foundation](https://courses.tranzf.org/course/view.php?id=18)
-* [Library Carpentry OpenRefine](https://librarycarpentry.org/lc-open-refine/)]
+* [Library Carpentry OpenRefine](https://librarycarpentry.org/lc-open-refine/)
 * [Wikidata:Tools/OpenRefine - Wikidata](https://www.wikidata.org/wiki/Wikidata:Tools/OpenRefine)
 
 ### Libraries
