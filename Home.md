@@ -1,4 +1,4 @@
-Welcome to the Refining Catalog Data wiki. This documentation supports a workshop on OpenRefine presented to colleagues in the Florida Academic Libraries consortium.
+Welcome to the Refining Catalog Data wiki. This documentation supports a tutorial on OpenRefine presented to colleagues in the Florida Academic Libraries consortium.
 
 ## Table of Contents
 
