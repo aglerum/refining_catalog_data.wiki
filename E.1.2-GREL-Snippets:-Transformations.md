@@ -1,4 +1,6 @@
-## Parse by Particular Character
+## Example GREL Snippets for Transforming Data in OpenRefine
+
+### Parse by Particular Character
 
 _Original String_
 
@@ -26,17 +28,17 @@ _Result String_
 
 `LIBRARY`
 
-## Combining Values
+### Combining Values
 
-### Concatenate Values of Multiple Columns
+#### Concatenate Values of Multiple Columns
 
 This example adds punctuation to format names that might have associated Terms of Address or Dates. Note that proper punctuation was added to `termsOfAddress` and `date` before running this GREL
 
 `cells["family"].value + ', ' + cells["given"].value + if (cells["termsOfAddress"].value!='null', cells["termsOfAddress"].value,'') + if (cells["date"].value!='null', ' ' + cells["date"].value,'')`
 
-## Manipulating Strings
+### Manipulating Strings
 
-### Remove ".0" from numbers transformed to text; add leading a zero for single digit numbers. 
+#### Remove ".0" from numbers transformed to text; add leading a zero for single digit numbers. 
 
 For example, the number "3" transforms to text as "3.0". If a single digit text number is need, use this GREL:
 
@@ -60,7 +62,7 @@ _Result String_
 
 `OSU FDA`
 
-### First seven words of a string
+#### First seven words of a string
 
 Caution: This does not render consistently. Not sure why. Check result. It may be because of leading or trailing spaces.
 
@@ -104,7 +106,7 @@ _Result String_
 
 `2018-09-03`
 
-### Parse out interior string plus conditional
+#### Parse out interior string plus conditional
 
 _Original String_
 
