@@ -32,7 +32,6 @@
 
 ### GREL
 * [General Refine Expression Language (GREL) Reference](https://github.com/OpenRefine/OpenRefine/wiki/Documentation-For-Users#reference)
-* [FSU Libraries Discovery Data Services Wiki](https://github.com/aglerum/discovery_data/wiki)
 * [RefinePro Knowledge Base for OpenRefine](http://kb.refinepro.com)
      * [Introduction to GREL (video)](http://kb.refinepro.com/2015/03/video-introduction-to-grel.html)
 
