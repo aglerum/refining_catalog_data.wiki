@@ -33,3 +33,7 @@ Verify that the _Show as:_ mode is **rows**.
 
 1. In the identifier column, go to **Edit column>Add a column based on this column...** and name the new column something like **row_index**.
 2. Enter this GREL: `rowIndex+1`.
+
+## Deleting Rows
+
+1. In the **All** column, go to **Edit rows>Remove all matching rows**.
