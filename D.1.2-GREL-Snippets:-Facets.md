@@ -1,4 +1,4 @@
-## Example GREL Snippets for Faceting oil OpenRefine
+## Example GREL Snippets for Faceting Columns in OpenRefine
 
 _Note:_ The `isNotNull()` control limits the expression to only cells that are not NULL.
 
