@@ -1,6 +1,6 @@
 ## Handling Large Files
 
-Large files (i.e. > .5GB), and in particular large MARC files, may require some preprocessing before uploading the data to OpenRefine.
+Large files (i.e. > .5GB), and in particular large MARC files, may require some preprocessing before uploading to OpenRefine.
 
 Take this example of a set of all EEBO catalog records as of June 16, 2019. The report was run using Aleph Service print-03 outputting as MARC. The result file downloaded as 583.9 KB, or just over .5GB, representing XX MARC records.
 
