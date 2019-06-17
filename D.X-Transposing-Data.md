@@ -120,7 +120,7 @@ _Method 2 Result_
 
 ### Transposing Rows into Columns
 
-There are also two methods for this transposing rows to columns. One method splits the row into a specified number of columns. The other method creates columns from values that are not delimited. The rows are transposed into columns for each index in the record. For example, the first row in the record is transformed into a column for row 1, the second row in the record is transformed into a column for row 2, etc. 
+There are also two methods for transposing rows to columns. One method splits the rows into a specified number of columns. The other method creates columns from rows according to the index in the record. The rows are transposed into columns for each index in the record. For example, the first row in the record is transformed into a column for row 1, the second row in the record is transformed into a column for row 2, etc. by using GREL in this pattern: `row.record.cells["NAME-OF-COLUMN-TO-TRANSPOSE"].value[0]`.The advantage of this method is that the data can be manipulated as part of the transposition.
 
 #### Method 1: Transposing Rows into a Specified Number of Columns
 
@@ -161,39 +161,47 @@ _Method 1 Result: Three columns_
 |3| | | |
 |3| | | |
 
+#### Method 2: Transposing Rows with Transformed Values into Columns
 
-#### Method 2: Transposing Rows with Non-delimited Values into Columns
+This process should be performed in **Record** mode.
 
 _Original_
 
-|Record|Formats|
+|Record|Categories|
 |---|---|
-|1|Online resource|
-| |Media|
-| |Print|
-|2|Print|
-| |Microform|
-| |Media|
+|1|Location:Main|
+| |Formats:Print|
+|2|Location:Main|
+| |Formats:Media|
+|3|Location:Medical|
+| |Formats:Online resource|
 
-1. For the column that has the Add a column based on that new column using this GREL: `row.record.cells["NAME-OF-COLUMN-TO-TRANSPOSE"].value[0]` for Row Index 1 of the record; `row.record.cells["NAME-OF-COLUMN-TO-TRANSPOSE"].value[1]` for Row Index 2 of the record, etc.
-2. Blank down the first, i.e. index column
-3. Facet by blank
-4. Remove matching rows
-
-[transpose3.jpg]
+1. For the column that has the rows to transpose, go to Edit column> Add a column based on this column... 
+2. Name the column _Locations_ then enter this GREL for row 1: `if(startsWith(row.record.cells.Categories.value[0],'Location:'),substring(row.record.cells.Categories.value[0],indexOf(row.record.cells.Categories.value[0],':')+1),'')` 
+3. Name the column _Formats_ then enter this GREL for row 1: `if(startsWith(row.record.cells.Categories.value[1],'Formats:'),substring(row.record.cells.Categories.value[1],indexOf(row.record.cells.Categories.value[1],':')+1),'')`
 
 _Result_
 
-|Record|Formats|Format1|Format2|Format3|
-|---|---|---|---|---|
-|1|Online resource|Online resource|Media|Print|
-| |Media| | | |
-| |Print| | | |
+|Record|Categories|Formats|Locations|
+|---|---|---|---|
+|1|Location:Main|Print|Main|
+| |Formats:Print|Print|Main|
+|2|Location:Main|Media|Main|
+| |Formats:Media|Media|Main|
+|3|Location:Medical|Online resource| Medical|
+| |Formats:Online resource|Online resource| Medical|
 
-Record rows 2 and 3 can now be deleted.
+To delete the rows great than row 1 (which now contains values for the new columns):
+1. Change _Show as:_ to **rows** mode.
+2. Facet the identifier column (i.e. **Record**) by blank. Go to **Facet>Customized facets>Facet by blank**.
+3. In the facet pane, select **true**.
+4. In the **All** column, go to **Edit rows>Remove all matching rows**.
 
 _Final_
 
-|Record|Formats|Format1|Format2|Format3|
-|---|---|---|---|---|
-|1|Online resource|Online resource|Media|Print|
+|Record|Categories|Formats|Locations|
+|---|---|---|---|
+|1|Location:Main|Print|Main|
+|2|Location:Main|Media|Main|
+|3|Location:Medical|Online resource| Medical|
+Medical|
