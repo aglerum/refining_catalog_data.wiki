@@ -43,7 +43,7 @@ In this example, there is a record for each title and its corresponding Bib numb
 _Original Table_
 
 |RECORD | BIB | OCLC | Title
-|--- | --- | ---
+|--- | --- | --- | --- |
 |1|029243867|(OCoLC)30145531|TITLE A|
 |2|028146296||TITLE B|
 | |022940704|(OCoLC)03370311|TITLE B|
@@ -57,7 +57,7 @@ _Note:_ Add `isNull` conditional if there is a possibility of the cells already 
 _Result Table_
 
 |RECORD | BIB | OCLC | Title
-|--- | --- | ---
+|--- | --- | ---| --- |
 |1|029243867|(OCoLC)30145531|TITLE A|
 |2|028146296|(OCoLC)03370311|TITLE B|
 | |022940704|(OCoLC)03370311|TITLE B|
