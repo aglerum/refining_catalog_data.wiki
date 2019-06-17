@@ -5,9 +5,7 @@
 ### [[F.1 Data Analysis Example 1|F.1 Data Analysis Example 1]]
 ### [[F.2 Data Analysis Example 1|F.1 Data Analysis Example 2]]
 
-
-
-### List of Example Files
+#### Example Files
 
 These files are located in `refining_catalog_data/examples/`.
 
