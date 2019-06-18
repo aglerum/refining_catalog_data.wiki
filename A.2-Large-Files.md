@@ -2,7 +2,7 @@
 
 Large files (i.e. > .5GB), and in particular large MARC files, may require some preprocessing before uploading to OpenRefine.
 
-Take this example of a set of all EEBO catalog records as of June 16, 2019. The report was run using Aleph Service print-03 outputting as MARC. The result file downloaded as 583.9 KB, or just over .5GB, representing 423,720 MARC records.
+Take this example of a set of all EEBO catalog records as of June 16, 2019. The report was run using Aleph Service `print-03` outputting as MARC. The result file downloaded as 583.9 KB, or just over .5GB, representing 423,720 MARC records.
 
 This MARC file is too large for MarcEdit to Convert to an OpenRefine TSV file. (See [Export MARC as TSV in MarcEdit](https://github.com/aglerum/refining_catalog_data/wiki/B.-Importing-Files#export-marc-as-tsv-in-marcedit)) The solution is to parse the MARC into smaller files using MarcEdit's SplitMarc tool. In the case of the EEBO records, trial and error determined that 50,000 MARC records could be converted to an OpenRefine TSV file, albeit that it takes almost 30 minutes per file to process.
 
