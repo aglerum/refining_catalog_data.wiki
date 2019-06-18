@@ -12,4 +12,6 @@ Here is the script for OSX's Terminal.
 
 `cat *.tsv > eebo.tsv`
 
-This merged TSV file can then be uploaded to OpenRefine.
+This merged TSV file can then be uploaded to OpenRefine. The 583.9 MB eebo.tsv file loaded into OpenRefine as 6,275,518 rows representing 423,720 records.
+
+To export the edited data as TSV to import into MarcEdit's OpenRefine tool, the project can be given a column for index numbers dividing the rows into 9 sections. 
