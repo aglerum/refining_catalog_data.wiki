@@ -40,6 +40,8 @@ Verify that the _Show as:_ mode is **rows**.
 
 ## Adding rows
 
+Work In Process!
+
 OpenRefine does not have a specific function for adding rows, but rows can be added following these steps.
 
 In a cell of any of the columns, but preferably the first or last for convenience, enter delimiters and placeholders for the new rows. In this example, the delimiter is `$`.
