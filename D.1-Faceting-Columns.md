@@ -18,4 +18,4 @@ Custom text facets can be used to create facets based on the column's text value
 2. Enter GREL as appropriate.
 3. Click **OK**.
 
-See [[X.X GREL Snippets: Facets]] for examples of using GREL for data analysis.
+See [[D.1.2 GREL Snippets: Facets]] for examples of using GREL for data analysis.
