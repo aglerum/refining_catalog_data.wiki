@@ -8,7 +8,7 @@ This is a particularly versatile function for manipulating data.
 2. Enter the appropriate GREL.
 3. Click **OK**.
 
-See [[E.1 GREL Snippets: Transformations]] for examples of utilizing GREL for data manipulation.
+See [[E.1.2 GREL Snippets: Transformations]] for examples of utilizing GREL for data manipulation.
 
 ### Common Transformations
 
